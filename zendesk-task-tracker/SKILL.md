@@ -1,6 +1,6 @@
 ---
 name: "zendesk-task-tracker"
-description: "Track Cath's personal tasks as Zendesk tickets — creating a ticket starts a task, solving it marks completion. Use when she asks to make/open a new ticket or task (often \"Title: ... / Estimated Minutes: ...\"), or to solve/close/complete/mark done one of her personal task tickets (tagged personal_task). Not for requester tickets she is working — those belong to zendesk-ticket-followup."
+description: "Track Cath's personal tasks as Zendesk tickets — creating a ticket starts a task, solving it marks completion. Use when she asks to make/open a new ticket or task (often 'Title: ... / Estimated Minutes: ...'), or to solve/close/complete/mark done one of her personal task tickets (tagged personal_task). Not for requester tickets she is working — those belong to zendesk-ticket-followup-direct (or the review tool's zendesk-ticket-followup)."
 ---
 
 # Zendesk Personal Task Tracker
