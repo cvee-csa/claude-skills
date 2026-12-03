@@ -1,9 +1,9 @@
 ---
-name: "zendesk-ticket-followup"
-description: "Work a CSA Zendesk ticket's back-and-forth for Cath: read new comments, verify answers in live systems, do approved work, and draft a concise reply for her to send. Use when Cath shares a cloudsecurityalliance.zendesk.com ticket link or a ticket number (e.g. #164473), or says a requester replied, updated, or asked something on a ticket she is working. Not for her personal task tickets (zendesk-task-tracker)."
+name: "zendesk-ticket-followup-direct"
+description: "Work a CSA Zendesk ticket's back-and-forth for Cath by reading Zendesk directly (Zendesk OAuth first, then her signed-in Chrome session): read new comments, verify answers in live systems, do approved work, and draft a concise reply for her to send. Use when Cath shares a cloudsecurityalliance.zendesk.com ticket link or a ticket number (e.g. #164473), or says a requester replied, updated, or asked something on a ticket she is working. Differs from the review tool's zendesk-ticket-followup, which works from the tool's cleaned thread. Not for her personal task tickets (zendesk-task-tracker)."
 ---
 
-# Zendesk ticket follow-up loop
+# Zendesk ticket follow-up loop (direct Zendesk access)
 
 Use when Cath shares a CSA Zendesk ticket (cloudsecurityalliance.zendesk.com) or says a new reply/update/question came in on a ticket she is working.
 
